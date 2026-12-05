@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+backups/
+*.db
+.env
+capture*.sh
+minapp.py
+/tmp/
